@@ -13,3 +13,4 @@ Suppose in college 1000 students are studying each student has unique ID but com
 
 ## Static method
 
+[Static Method Example](https://github.com/ali-abid/Java/blob/master/staticMethod.java)
