@@ -24,3 +24,5 @@ Suppose in college 1000 students are studying each student has unique ID but com
 * this and super can not use in static context.
 
 ### Example
+
+[Static Method Restrictions](https://github.com/ali-abid/Java/blob/master/restrictionStatic.java)
