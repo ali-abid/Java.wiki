@@ -1,4 +1,4 @@
 # static
 ## static instance variable
-* Memory efficient
+* Memory efficient  
 *Refer to common properties of all objects.
