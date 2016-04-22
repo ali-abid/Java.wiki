@@ -7,7 +7,7 @@
 ###Example
 Suppose in college 1000 students are studying each student has unique ID but common college name. For 1000 objects we do not need to repeat common things again and again. So in this case we can use "static" instance variable. This variable only get memory once in class area at the time of class loading.
 
-[static instance variable example](https://github.com/ali-abid/Java)
+[Static Variable Example](https://github.com/ali-abid/Java/blob/master/staticVariable.java)
 
 ![](http://www.javatpoint.com/images/staticvariable.JPG)
 
