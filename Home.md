@@ -18,3 +18,9 @@ Suppose in college 1000 students are studying each student has unique ID but com
 
 #### Example
 [Static Method Example](https://github.com/ali-abid/Java/blob/master/staticMethod.java)
+
+## Restrictions in static method. 
+* Static method can not use non static data members or call non-static methods directly.  
+* this and super can not use in static context.
+
+### Example
