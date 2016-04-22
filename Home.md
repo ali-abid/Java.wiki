@@ -10,3 +10,6 @@ Suppose in college 1000 students are studying each student has unique ID but com
 [static instance variable example](https://github.com/ali-abid/Java)
 
 ![](http://www.javatpoint.com/images/staticvariable.JPG)
+
+## Static method
+
