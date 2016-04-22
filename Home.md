@@ -1,4 +1,4 @@
-—Static
+#Static
 ## Static instance variable
 * keyword "static"
 * Memory efficient  
