@@ -12,5 +12,8 @@ Suppose in college 1000 students are studying each student has unique ID but com
 ![](http://www.javatpoint.com/images/staticvariable.JPG)
 
 ## Static method
+* Static method can be invoked without the need for creation an instance of a class.  
+* Static method can access static data member and can change the value of it.  
+* Static method belong to the class rather than object of the class.
 
 [Static Method Example](https://github.com/ali-abid/Java/blob/master/staticMethod.java)
